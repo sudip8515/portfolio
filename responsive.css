@@ -1,0 +1,111 @@
+@media (max-width: 768px) {
+    .firstsection {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .firstsection>div {
+        width: 80%;
+    }
+
+    .rightsection img {
+        width: 100%;
+    }
+
+    hr {
+        margin: 30px 20px;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(7, 150px);
+        justify-content: center;
+        /* centers the grid inside container */
+        max-width: fit-content;
+        /* shrink to grid content width */
+    }
+}
+
+
+@media (max-width: 1023px) {
+    .thirdsection {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        padding: 20px 10px !important;
+        margin: 0 auto !important;
+    }
+
+    .project-badge.pb {
+        margin-left: 160px !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        width: 100% !important;
+        max-width: 255px;
+        text-align: center !important;
+    }
+
+    .headingb {
+        margin-left: 0 !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        width: 100% !important;
+        max-width: 600px;
+        text-align: center !important;
+    }
+
+    .cardContainer {
+        margin-left: 0 !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+        width: 100% !important;
+        max-width: 600px;
+        justify-content: center !important;
+    }
+}
+
+
+
+@media (max-width: 1023px) {
+
+    .project-badge.pb,
+    .headingb,
+    .cardContainer {
+        padding: 0 10px;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .headingb {
+        font-size: 20px;
+    }
+
+    .cardContainer {
+        justify-content: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-heading {
+        font-size: 40px;
+        padding: 20px 10px;
+    }
+
+    .email-link {
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    .box {
+        padding: 25px 15px;
+    }
+}

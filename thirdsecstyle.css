@@ -1,0 +1,94 @@
+
+
+
+.headingb {
+    margin-left: 184px;
+    margin-top: 12px;
+    font-size: 25px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.cardContainer {
+    margin: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-left: 180px;
+}
+
+.card {
+
+    width: 500px;
+    height: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #a8a5a5;
+    position: relative;
+}
+
+
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+*/ .thirdsection {
+    background-color: rgb(0, 0, 33);
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.project-badge.pb {
+    width: 100%;
+    max-width: 266px;
+    margin: 0 auto;
+    padding: 5px 20px;
+    box-sizing: border-box;
+    text-align: left;
+    margin-left: 253px;
+}
+
+.headingb {
+    width: 100%;
+    max-width: 1000px;
+    margin: 12px auto 0 auto;
+    padding: 0 20px;
+    font-size: 25px;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: left;
+    margin-left: 235px;
+}
+
+.cardContainer {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.card {
+    width: 500px;
+    max-width: 100%;
+    height: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #a8a5a5;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

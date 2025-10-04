@@ -1,0 +1,116 @@
+.secondsection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.size {
+    font-size: 19px;
+}
+
+.download img {
+    margin: -13px 5px;
+}
+
+.green {
+    background-color: rgb(49, 194, 49);
+}
+
+.item {
+    /* width: 232px; */
+    padding: 23px;
+    background: #224370;
+    border-radius: 12px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+
+}
+
+
+
+
+.one img {
+    width: 110px;
+}
+
+.two img {
+    width: 110px;
+}
+
+.three img {
+    width: 105px;
+}
+
+.four img{
+    width: 100px;
+}
+
+.five img{
+    width: 95px;
+}
+
+.six img{
+    width: 100px;
+}
+
+.seven img{
+    width: 105px;
+}
+.eight img{
+    width: 105px;
+}
+
+.nine img{
+    width: 110px;
+}
+
+.ten img{
+    width: 105px;
+}
+
+
+.one div {
+    margin: 25px;
+}
+
+.two div {
+    margin: 3px;
+}
+
+.three div {
+    margin: 8px;
+}
+
+
+.grid {
+    max-width: 90vw;
+    margin: auto;
+}
+
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    max-width: 90vw;
+    margin: auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+
+.download {
+    padding: 20px;
+}
+
+.grid-text {
+    padding: 30px;
+}
+
+.grid-text span {
+    color: gray;
+}
+
+
